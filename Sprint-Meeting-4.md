@@ -1,13 +1,4 @@
-# Xây dựng ứng dụng web với Laravel
-
-## Mục lục (phần 2)
-
-* **2.5 Middleware**
-* **2.6 Authentication**
-* **2.7 Blade template**
-
----
-
+# Sprint Meeting 4: 16/9/2025
 # 2.5 Middleware
 
 **Định nghĩa:** Middleware là lớp đứng giữa HTTP request và application — nó xử lý yêu cầu trước (và/hoặc sau) khi request đi vào controller hoặc trả response về client. Middleware thường dùng để kiểm tra xác thực, phân quyền, log, xử lý CORS, throttle, v.v.
@@ -267,10 +258,3 @@ Trong view con:
 * Dùng View Composers để truyền dữ liệu chung (ví dụ menu, user info).
 
 ---
-
-## Tài liệu tham khảo / bước tiếp theo
-
-* Đọc thêm trong tài liệu chính thức: *Laravel Docs* (Middleware, Authentication, Blade).
-* Thực hành: tạo project nhỏ triển khai auth + middleware cho phân quyền, và thiết kế layout Blade dùng components.
-
-*End of 2.5 — 2.7*
