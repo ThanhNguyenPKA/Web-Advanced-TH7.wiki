@@ -1,5 +1,5 @@
 # Sprint Meeting 4: 16/9/2025
-# 2.5 Middleware
+# Userstory 8: Middleware
 
 **Định nghĩa:** Middleware là lớp đứng giữa HTTP request và application — nó xử lý yêu cầu trước (và/hoặc sau) khi request đi vào controller hoặc trả response về client. Middleware thường dùng để kiểm tra xác thực, phân quyền, log, xử lý CORS, throttle, v.v.
 
@@ -78,7 +78,7 @@ return $response;
 
 ---
 
-# 2.6 Authentication
+# Userstory 9: Authentication
 
 **Tổng quan:** Laravel cung cấp nhiều cách để triển khai authentication: từ hệ thống thủ công (Auth::attempt, guards) đến các giải pháp sẵn như Laravel Breeze, Jetstream, Fortify, hoặc `laravel/ui` cho scaffold truyền thống.
 
@@ -150,7 +150,7 @@ $request->session()->regenerateToken();
 
 ---
 
-# 2.7 Blade template
+# Userstory 10: Blade template
 
 **Định nghĩa:** Blade là engine template của Laravel, cho phép viết view với cú pháp nhẹ, hỗ trợ inheritance, components, directive, control structures, và escape output.
 
