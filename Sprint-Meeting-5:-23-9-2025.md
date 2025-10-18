@@ -148,4 +148,97 @@ Sau khi thực hiện thành công một yêu cầu `GET`, Server có thể tr�
   - Phản hồi đúng chuẩn (`return view()`, `return response()->json()`, v.v.)
 
 # User Stories 12: Authencation
+- Sử dụng Authentication Breeze
+## Requirement (Yêu cầu)
+
+- Node  
+- Brew  
+- NPM  
+- Breeze  
+
+*(Để cài Node sử dụng Brew. Để cài NPM thì cần Node. Để cài Authentication Breeze thì cần NPM.)*
+
+---
+## STEP 1: Brew Installation  
+(Cài đặt brew để cài đặt NODE)
+
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+Chạy các lệnh sau:
+
+```bash
+echo >> /home/vscode/.bashrc
+echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"' >> /home/vscode/.bashrc
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+sudo apt-get install build-essential
+```
+
+---
+
+## STEP 2: Node  
+
+(Cài đặt Node trước khi cài NPM)
+
+```bash
+brew install node
+```
+
+---
+
+## STEP 3: NPM Installation  
+(Cài đặt NPM để cài các thư viện phần mềm khác)
+
+### install npm
+
+```bash
+curl -k -O -L https://npmjs.org/install.sh | sh
+```
+
+## STEP 4: Install Package (Cài đặt các gói phần mềm khác), ví dụ BREEZE
+
+### BREEZE Installation
+
+#### Use (sử dụng) Composer Install
+
+```bash
+composer require laravel/breeze --dev
+```
+
+Cài Breeze (tùy phiên bản, dùng `php artisan list` để xem lệnh khả dụng):
+
+```bash
+php artisan breeze:install
+```
+## Remove Package (Gỡ gói)
+
+Để gỡ ứng dụng (nếu không muốn cài nữa):
+
+### Use (sử dụng) Composer Remove
+
+```bash
+composer remove vendor/package
+```
+
+**Ví dụ:**
+
+```bash
+composer remove laravel/breeze --dev
+```
+
+---
+
+## Build assets  
+
+```bash
+npm run build
+```
+## Result (Kết quả)
+- Đăng ký: 
+<img width="1473" height="564" alt="image" src="https://github.com/user-attachments/assets/467f4098-d3bf-414e-9477-08f1aefcefec" />
+
+- Đăng nhập:
+<img width="1504" height="407" alt="image" src="https://github.com/user-attachments/assets/c998be0f-ffe2-485a-b8f3-f2f820b63507" />
+
 
